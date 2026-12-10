@@ -13,6 +13,7 @@
     pieza Tablero[8][8];
 
     void InicializarTablero(){
+        
         for (int fila = 0; fila < 8; fila++){
             for (int columna = 0; columna < 8; columna++){
                 Tablero[fila][columna].tipo = '\0';
@@ -47,8 +48,16 @@
         
     }
     void MostrarTablero (){
+        cout<<"  ";
+        for (char letra = 'A'; letra <= 'H'; letra++)
+        {
+            cout<<letra<<"  ";
+        }
+        cout<<endl;
+        
         for (int fila = 0; fila < 8; fila++)
         {
+            cout<<8 - fila<<" ";
             for (int columna = 0; columna < 8; columna++)
             {
                 if (Tablero[fila][columna].tipo == '\0')
